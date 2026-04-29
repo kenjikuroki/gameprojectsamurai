@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 749b440a89ba46d4a9ea4e4f2054868b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2667912639747749363
+    second: JUMP ATTACK_0
+  - first:
+      213: 5237470998302285486
+    second: JUMP ATTACK_1
+  - first:
+      213: 2880874535001618027
+    second: JUMP ATTACK_2
+  - first:
+      213: -7814636074822346827
+    second: JUMP ATTACK_3
+  - first:
+      213: -8819720867569631878
+    second: JUMP ATTACK_4
+  - first:
+      213: -9157702338214973837
+    second: JUMP ATTACK_5
+  - first:
+      213: 4057625623600143780
+    second: JUMP ATTACK_6
+  - first:
+      213: -3033628928763749174
+    second: JUMP ATTACK_7
+  - first:
+      213: 6636185400977657532
+    second: JUMP ATTACK_8
+  - first:
+      213: 1518816498312221263
+    second: JUMP ATTACK_9
+  - first:
+      213: -2596436692823609667
+    second: JUMP ATTACK_10
+  - first:
+      213: -6427086506302507482
+    second: JUMP ATTACK_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JUMP ATTACK_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 60
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a83098c0e572f43ab5d925f6a0dc8b
+      internalID: 2667912639747749363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_1
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 61
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d198dc39c3ceda244b9bcba5e1548838
+      internalID: 5237470998302285486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_2
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 0
+        width: 62
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcf092f9a43b1e547abf25cbdfe0fcd4
+      internalID: 2880874535001618027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_3
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 0
+        width: 64
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1518acf49d8e3344db26767c1a216266
+      internalID: -7814636074822346827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_4
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 64
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a0b3b8b76917e4eb36710216c57520
+      internalID: -8819720867569631878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_5
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 0
+        width: 75
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d7a3607ebe8edc48bdb54e0752f7f95
+      internalID: -9157702338214973837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_6
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 0
+        width: 75
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e80d94dce83f564983da1a3bdcc0c89
+      internalID: 4057625623600143780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_7
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 0
+        width: 41
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eeab26b213492346a38a59938b47f7f
+      internalID: -3033628928763749174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_8
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 0
+        width: 60
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ff817ec2053dc4d9369df424d413f5
+      internalID: 6636185400977657532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_9
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 0
+        width: 56
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e65fb8ef53a3784b8185fe3ca34996a
+      internalID: 1518816498312221263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_10
+      rect:
+        serializedVersion: 2
+        x: 1337
+        y: 0
+        width: 49
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ee47e9ea701934fa4bf4e9df3083d6
+      internalID: -2596436692823609667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JUMP ATTACK_11
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 0
+        width: 48
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11111111}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086fb1c4756dba54ab5e80b24f61f3f7
+      internalID: -6427086506302507482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1c08390d0c5ddb34a86da167cdd8ce10
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      JUMP ATTACK_0: 2667912639747749363
+      JUMP ATTACK_1: 5237470998302285486
+      JUMP ATTACK_10: -2596436692823609667
+      JUMP ATTACK_11: -6427086506302507482
+      JUMP ATTACK_2: 2880874535001618027
+      JUMP ATTACK_3: -7814636074822346827
+      JUMP ATTACK_4: -8819720867569631878
+      JUMP ATTACK_5: -9157702338214973837
+      JUMP ATTACK_6: 4057625623600143780
+      JUMP ATTACK_7: -3033628928763749174
+      JUMP ATTACK_8: 6636185400977657532
+      JUMP ATTACK_9: 1518816498312221263
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

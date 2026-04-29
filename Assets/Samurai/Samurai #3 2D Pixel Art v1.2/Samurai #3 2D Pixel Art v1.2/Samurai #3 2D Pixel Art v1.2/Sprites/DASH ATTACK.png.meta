@@ -1,0 +1,388 @@
+fileFormatVersion: 2
+guid: b317c4184583ea24fbe598f8511c30fd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2434633220021155577
+    second: DASH ATTACK_0
+  - first:
+      213: -3103327561143108695
+    second: DASH ATTACK_1
+  - first:
+      213: 6553963188973205681
+    second: DASH ATTACK_2
+  - first:
+      213: -6440853882449054891
+    second: DASH ATTACK_3
+  - first:
+      213: 3281906416268265256
+    second: DASH ATTACK_4
+  - first:
+      213: -7348451400521457936
+    second: DASH ATTACK_5
+  - first:
+      213: -6444606155270972608
+    second: DASH ATTACK_6
+  - first:
+      213: -3055397265071886228
+    second: DASH ATTACK_7
+  - first:
+      213: -1564587797289902466
+    second: DASH ATTACK_8
+  - first:
+      213: 6854818468338811795
+    second: DASH ATTACK_9
+  - first:
+      213: 6068932129606598200
+    second: DASH ATTACK_10
+  - first:
+      213: 7813951113753387630
+    second: DASH ATTACK_11
+  - first:
+      213: 3294683174483630275
+    second: DASH ATTACK_12
+  - first:
+      213: 1994902198317951820
+    second: DASH ATTACK_13
+  - first:
+      213: 738871315237695676
+    second: DASH ATTACK_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DASH ATTACK_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 8
+        width: 40
+        height: 36
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5138889}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1001ba365511e64abf6d8f7be85f8df
+      internalID: -2434633220021155577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_1
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 8
+        width: 41
+        height: 35
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5285714}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d3c9ebe092c9ec4db64870a38a91669
+      internalID: -3103327561143108695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_2
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 8
+        width: 41
+        height: 34
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5441176}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 260e3857250bd5b4ea16e94c5ec093b6
+      internalID: 6553963188973205681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_3
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 8
+        width: 41
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6649a89ae8062a64dad2b0a0b6e0b61b
+      internalID: -6440853882449054891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_4
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 8
+        width: 80
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4512195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31155c797314968498829ace200133eb
+      internalID: 3281906416268265256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_6
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 8
+        width: 65
+        height: 46
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4021739}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a1f7df152825344ca1808aa0889ae77
+      internalID: -6444606155270972608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_8
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 8
+        width: 71
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5875312ad43d3f840a633c07f5472b07
+      internalID: -1564587797289902466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_11
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 8
+        width: 74
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4512195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0989f698d654cab4daa4ef926e5e483a
+      internalID: 7813951113753387630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DASH ATTACK_12
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 8
+        width: 36
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4868421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f490a76be36fecd47959c74e4a46c415
+      internalID: 3294683174483630275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c87d5f2308fd3434aa4e218798b63b2c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DASH ATTACK_0: -2434633220021155577
+      DASH ATTACK_1: -3103327561143108695
+      DASH ATTACK_10: 6068932129606598200
+      DASH ATTACK_11: 7813951113753387630
+      DASH ATTACK_12: 3294683174483630275
+      DASH ATTACK_13: 1994902198317951820
+      DASH ATTACK_14: 738871315237695676
+      DASH ATTACK_2: 6553963188973205681
+      DASH ATTACK_3: -6440853882449054891
+      DASH ATTACK_4: 3281906416268265256
+      DASH ATTACK_5: -7348451400521457936
+      DASH ATTACK_6: -6444606155270972608
+      DASH ATTACK_7: -3055397265071886228
+      DASH ATTACK_8: -1564587797289902466
+      DASH ATTACK_9: 6854818468338811795
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

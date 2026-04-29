@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DemonSamuraiCtrl
+  m_Controller: {fileID: 9100000, guid: d3ed65c989db651469b2188884803a2f, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: cb4800758cb85d1439df06a4a839f0b6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 433aa661de1532f439ddbc6c290b634e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e89e58c3061e9b844b8d2863f2c7e537, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e5e0fc57790274e4ea0e3702db276dca, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6b7a7c4d78b1926448560fba127ea973, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 67cfe7e922bf300499556e092b3e29c7, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: bc2ce0aa168124242a444a79fd0d42a3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6de914ebddb31bf419e640a8ab692f5f, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 23bfed793142bd349b7916ec06bf366d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 356106761a887ee4da6284316674a0d3, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: f5fde05098c6ec94fb56832da0cd792e, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 1934ae3a1e25d4449a685fb71002cffd, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 00f1f1b37a2a21449bb3a3930cff318d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 10d33daee249f6249915b5636c5c8356, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3e7539ac35692d34781a07ff96bba7d4, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6a7a25c0f54cd9648a74eebe9f32e8ad, type: 2}

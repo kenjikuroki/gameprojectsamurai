@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip -l \"/c/Users/kurok/StudioProject/My project/Assets/Samurai/Autumn Forest 2D Pixel Art.zip\")",
+      "Bash(powershell -Command \"Expand-Archive -Path 'Autumn Forest 2D Pixel Art.zip' -DestinationPath 'Autumn Forest 2D Pixel Art' -Force\")",
+      "Bash(powershell -Command ' *)",
+      "Bash(python3 -c ' *)",
+      "Bash(powershell -command ' *)",
+      "Bash(xargs grep *)",
+      "Bash(python -c ' *)",
+      "Bash(awk '{print $9, $5}')",
+      "Bash(file \"/c/Users/kurok/StudioProject/My project/Assets/samurai/FULL_Samurai 2D Pixel Art v1.2/FULL_Samurai 2D Pixel Art v1.2/Sprites/\"*.png)",
+      "Bash(dir \"C:\\\\Users\\\\kurok\\\\StudioProject\\\\My project\\\\Assets\\\\Samurai\\\\Demon Samurai 2D Pixel Art\\\\Demon Samurai 2D Pixel Art\\\\Sprites\")",
+      "Bash(dir \"C:\\\\Users\\\\kurok\\\\StudioProject\\\\My project\\\\Assets\\\\Samurai\\\\Demon Samurai 2D Pixel Art\" /s /b)",
+      "Bash(findstr /i \"\\\\.png\")",
+      "Bash(dir \"C:\\\\Users\\\\kurok\\\\StudioProject\\\\My project\\\\Assets\\\\Animations\\\\Samurai2\" /b)",
+      "Bash(dir \"C:\\\\Users\\\\kurok\\\\StudioProject\\\\My project\\\\Assets\\\\Samurai\" /b)",
+      "Bash(dir \"C:\\\\Users\\\\kurok\\\\StudioProject\\\\My project\\\\Assets\\\\Samurai\" /s /b /a-d)",
+      "Bash(findstr /i \"panda\")"
+    ]
+  }
+}

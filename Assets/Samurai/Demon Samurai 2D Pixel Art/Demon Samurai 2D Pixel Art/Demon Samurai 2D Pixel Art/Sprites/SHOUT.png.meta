@@ -1,0 +1,708 @@
+fileFormatVersion: 2
+guid: d5bd0b17fb4789a4dacd8b9161fffaa1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7663043178125236870
+    second: SHOUT_0
+  - first:
+      213: 4149497522002926721
+    second: SHOUT_1
+  - first:
+      213: -3566002665930362643
+    second: SHOUT_2
+  - first:
+      213: -3511230083084692977
+    second: SHOUT_3
+  - first:
+      213: 1132898558249635211
+    second: SHOUT_4
+  - first:
+      213: 4016192694171435973
+    second: SHOUT_5
+  - first:
+      213: -2167453151372684761
+    second: SHOUT_6
+  - first:
+      213: -4892760523320518457
+    second: SHOUT_7
+  - first:
+      213: -5990530169722634185
+    second: SHOUT_8
+  - first:
+      213: 3639391799110573132
+    second: SHOUT_9
+  - first:
+      213: -2968737917125649900
+    second: SHOUT_10
+  - first:
+      213: -2051004898464921895
+    second: SHOUT_11
+  - first:
+      213: 3583585459379156478
+    second: SHOUT_12
+  - first:
+      213: 1338380549273907225
+    second: SHOUT_13
+  - first:
+      213: -6717962665732840784
+    second: SHOUT_14
+  - first:
+      213: 4115979666558454906
+    second: SHOUT_15
+  - first:
+      213: 1563324233132465704
+    second: SHOUT_16
+  - first:
+      213: -5713886659650747673
+    second: SHOUT_17
+  - first:
+      213: -8226910241372317182
+    second: SHOUT_18
+  - first:
+      213: -8277192343063156796
+    second: SHOUT_19
+  - first:
+      213: -6231073876130077870
+    second: SHOUT_20
+  - first:
+      213: 2365262984595069755
+    second: SHOUT_21
+  - first:
+      213: 6880110649927329147
+    second: SHOUT_22
+  - first:
+      213: 7208109761059629290
+    second: SHOUT_23
+  - first:
+      213: -4609923595027032759
+    second: SHOUT_24
+  - first:
+      213: -4663111066175170358
+    second: SHOUT_25
+  - first:
+      213: -7966324367894220055
+    second: SHOUT_26
+  - first:
+      213: 4605768234729589599
+    second: SHOUT_27
+  - first:
+      213: 4704536797817858706
+    second: SHOUT_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 1
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SHOUT_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 0
+        width: 35
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2991d6e14a333bb4291be8c4b339bef1
+      internalID: 7663043178125236870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_1
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b74fb0c821ac0e4880f472afe25c876
+      internalID: 4149497522002926721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_2
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa3692846f0945541a0b60b61116eafb
+      internalID: -3566002665930362643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_3
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8aef11f53610b8459ba409fe3290fc7
+      internalID: -3511230083084692977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_4
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e539ecc26ffc254ab74af66697ca8f2
+      internalID: 1132898558249635211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_5
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f401de7b71938c4faf6d8cf63246330
+      internalID: 4016192694171435973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_6
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 0
+        width: 33
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3da031cbb9f72ea45884adefc306ccc5
+      internalID: -2167453151372684761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_7
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 63
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c33342070132fb4ba430dfcd8a480f1
+      internalID: -4892760523320518457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_8
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 0
+        width: 66
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38115ddbd49f2f548916d973468eae7f
+      internalID: -5990530169722634185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_9
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 0
+        width: 76
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bc04f0fe093a394fbb89981d8f74210
+      internalID: 3639391799110573132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_10
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 0
+        width: 10
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 066b391f0de333545ab8a6dd49865699
+      internalID: -2968737917125649900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_11
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 0
+        width: 50
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb235d80826ce64088c7e63e95e5313
+      internalID: -2051004898464921895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_12
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 0
+        width: 13
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7e27e2714f5d7d4b8669a22f35df980
+      internalID: 3583585459379156478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_13
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 0
+        width: 51
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a776b3771ac6142ab069e9392abc6a
+      internalID: 1338380549273907225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_14
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 0
+        width: 4
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4608b16da70762c488b2b58e2cfd8b02
+      internalID: -6717962665732840784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_15
+      rect:
+        serializedVersion: 2
+        x: 1475
+        y: 0
+        width: 48
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cbc3d5f29de58843b9af86295a76f12
+      internalID: 4115979666558454906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_16
+      rect:
+        serializedVersion: 2
+        x: 1535
+        y: 0
+        width: 3
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 735219957ef8b5f4ba325590678eada3
+      internalID: 1563324233132465704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_17
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 0
+        width: 49
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a533534a8a2e6a4cb4f6eca76bef91c
+      internalID: -5713886659650747673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_18
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 0
+        width: 49
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4e199ac295d8e94dae9a3efff508c50
+      internalID: -8226910241372317182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_19
+      rect:
+        serializedVersion: 2
+        x: 1835
+        y: 0
+        width: 51
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3473c6880b19a5a4e84df1b77fc0b31a
+      internalID: -8277192343063156796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SHOUT_20
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 0
+        width: 47
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5, y: 0.11764706}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d78c751a6a87c3749ac87787a6d832ca
+      internalID: -6231073876130077870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 62e4c9a19580b7a44b28514367ce33cd
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SHOUT_0: 7663043178125236870
+      SHOUT_1: 4149497522002926721
+      SHOUT_10: -2968737917125649900
+      SHOUT_11: -2051004898464921895
+      SHOUT_12: 3583585459379156478
+      SHOUT_13: 1338380549273907225
+      SHOUT_14: -6717962665732840784
+      SHOUT_15: 4115979666558454906
+      SHOUT_16: 1563324233132465704
+      SHOUT_17: -5713886659650747673
+      SHOUT_18: -8226910241372317182
+      SHOUT_19: -8277192343063156796
+      SHOUT_2: -3566002665930362643
+      SHOUT_20: -6231073876130077870
+      SHOUT_21: 2365262984595069755
+      SHOUT_22: 6880110649927329147
+      SHOUT_23: 7208109761059629290
+      SHOUT_24: -4609923595027032759
+      SHOUT_25: -4663111066175170358
+      SHOUT_26: -7966324367894220055
+      SHOUT_27: 4605768234729589599
+      SHOUT_28: 4704536797817858706
+      SHOUT_3: -3511230083084692977
+      SHOUT_4: 1132898558249635211
+      SHOUT_5: 4016192694171435973
+      SHOUT_6: -2167453151372684761
+      SHOUT_7: -4892760523320518457
+      SHOUT_8: -5990530169722634185
+      SHOUT_9: 3639391799110573132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
